@@ -1,0 +1,42 @@
+*{
+    padding:0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+
+body{
+        overflow: hidden;
+
+}
+#container{
+    background-image: url("https://media.tenor.com/7-K3tznSTIIAAAAM/animated-anime-aesthetic.gif");
+   background-size: cover;
+   background-repeat: no-repeat;
+   height: 100vh;
+   width: 100%;
+   position: relative;
+   
+}
+
+.char{
+    position: absolute;
+    bottom: 30px;
+}
+
+.char1{
+    left: 30px;
+    height: 200px;
+    transform: scaleX(-1);
+
+
+}
+
+.char2{
+    right: 30px;
+    height: 200px;
+    transform: scaleX(1);
+    
+} 
+
+
